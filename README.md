@@ -7,9 +7,7 @@
 
 ## Project Overview
 
-This repository contains the R code used for the retrospective cohort study:
-
-> Hyperlipidemia as a Risk Factor for In-Hospital Mortality in Emergency Department Patients with Acute Myocardial Infarction or Cerebrovascular Accident: A MIMIC-IV Retrospective Cohort Study.
+This project was completed as part of the master's course **Analysis of Routinely Collected Healthcare Data** in May 2025 in the MSc in Health Sciences (Major in Health Economics and Policy) at the University of Lucerne. It involved conducting a retrospective cohort study using the MIMIC-IV database, from cohort selection and data preparation to statistical analysis and interpretation of the results.
 
 The study investigates whether hyperlipidemia is independently associated with in-hospital mortality among emergency department patients diagnosed with acute myocardial infarction (AMI) and/or cerebrovascular accident (stroke) using data from the MIMIC-IV database.
 
